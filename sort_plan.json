@@ -1,0 +1,62 @@
+[
+  {
+    "item": "apple fruit.jpg",
+    "raw_label": "organic",
+    "label": "organic",
+    "confidence": 0.92,
+    "moisture": 0.36,
+    "weight_kg": 0.24,
+    "bin": "LEFT",
+    "reason": "clean_organic"
+  },
+  {
+    "item": "cardboard.jpg",
+    "raw_label": "contaminated",
+    "label": "contaminated",
+    "confidence": 0.5,
+    "moisture": 0.81,
+    "weight_kg": 1.18,
+    "bin": "REJECT",
+    "reason": "low_confidence(0.50<0.72)"
+  },
+  {
+    "item": "contaminated trashes.jpg",
+    "raw_label": "contaminated",
+    "label": "contaminated",
+    "confidence": 0.66,
+    "moisture": 0.54,
+    "weight_kg": 0.89,
+    "bin": "REJECT",
+    "reason": "low_confidence(0.66<0.72)"
+  },
+  {
+    "item": "organic trashes.jpg",
+    "raw_label": "organic",
+    "label": "organic",
+    "confidence": 0.84,
+    "moisture": 0.41,
+    "weight_kg": 0.37,
+    "bin": "LEFT",
+    "reason": "clean_organic"
+  },
+  {
+    "item": "plastic bottle.jpg",
+    "raw_label": "non_organic",
+    "label": "non_organic",
+    "confidence": 0.82,
+    "moisture": 0.08,
+    "weight_kg": 0.37,
+    "bin": "RIGHT",
+    "reason": "clean_non_organic"
+  },
+  {
+    "item": "plastic-bags.jpg",
+    "raw_label": "non_organic",
+    "label": "non_organic",
+    "confidence": 0.89,
+    "moisture": 0.08,
+    "weight_kg": 0.34,
+    "bin": "RIGHT",
+    "reason": "clean_non_organic"
+  }
+]
