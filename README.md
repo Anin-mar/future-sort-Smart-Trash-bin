@@ -9,12 +9,12 @@ Single-stream recycling usually fails because of contamination—wet, soiled, or
    - **Organic (`LEFT`):** Clean organic items above the confidence threshold.
    - **Non-Organic / Recycling (`RIGHT`):** Clean recyclable items above the confidence threshold.
    - **Contaminated (`REJECT`):** Any item flagged for low confidence (`< 0.72`), high moisture (`> 0.65`), or overweight/tangled load (`> 1.20 kg`).
-2. **`blender smart-sort bpy` + `futuresort smart trash bin.blend` (Blender 3D Digital Twin):** Reads `sort_plan.json`, animates the motorized tilt-flap to sort each item into the `ORGANIC`, `REJECT`, or `RECYCLING` chamber, and dynamically lights up the center sensor indicator (`FS_AxleBearing`) by status (cyan while scanning, green for organic, blue for recycling, red for reject).
+2. **`blender_smart_sort.py` + `futuresort smart trash bin.blend` (Blender 3D Digital Twin):** Reads `sort_plan.json`, animates the motorized tilt-flap to sort each item into the `ORGANIC`, `REJECT`, or `RECYCLING` chamber, and dynamically lights up the center sensor indicator (`FS_AxleBearing`) by status (cyan while scanning, green for organic, blue for recycling, red for reject).
 
 ## Repository Files
 - `classifier.py` — Standalone Python waste classifier with sensor fusion and JSON export.
 - `sort_plan.json` — Generated 6-item routing plan demonstrating `LEFT`, `RIGHT`, and `REJECT` decisions.
-- `blender smart-sort bpy` — Blender Python (`bpy`) script driving the 3D Smart Bin animation and `FS_AxleBearing` status LED (a sensor that color changes every different type of rubbish is in).
+- `blender_smart_sort.py` — Blender Python (`bpy`) script driving the 3D Smart Bin animation and `FS_AxleBearing` status LED (a sensor that color changes every different type of rubbish is in).
 - `futuresort smart trash bin.blend` — Saved Blender 3D scene of the FutureSort cabinet.
 
 ## Sample Output (`sort_plan.json`)
